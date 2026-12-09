@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nobuki Shiohama | Mechanical Engineering</title>
+  <title>Mechanical Engineering | Nobuki Shiohama</title>
   <meta name="description" content="Portfolio of Nobuki Shiohama, mechanical engineering student at CSULB with a passion for aerospace." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,22 +13,22 @@
 <body>
 
   <header class="nav" id="nav">
-    <a href="#top" class="nav__logo">NS<span>.</span></a>
+    <a href="./" class="nav__logo">NS<span>.</span></a>
     <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span>
     </button>
     <nav class="nav__links" id="navLinks">
       <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#beyond">Beyond Engineering</a>
-      <a href="#contact" class="nav__cta">Contact</a>
+      <a href="projects/">Projects</a>
+      <a href="experience/">Experience</a>
+      <a href="garden/">Garden</a>
+      <a href="beyond/">Beyond Engineering</a>
+      <a href="contact/" class="nav__cta">Contact</a>
     </nav>
   </header>
 
   <main id="top">
-
-    <!-- HERO -->
+<!-- HERO -->
     <section class="hero">
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="container hero__inner">
@@ -38,8 +38,8 @@
           Hi! Thanks for stopping by. Here's a glimpse into what I've been up to.
         </p>
         <div class="hero__actions">
-          <a href="#projects" class="btn btn--primary">View my work</a>
-          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          <a href="projects/" class="btn btn--primary">View my work</a>
+          <a href="contact/" class="btn btn--ghost">Get in touch</a>
         </div>
       </div>
       <a href="#about" class="hero__scroll" aria-label="Scroll to about">
@@ -98,273 +98,12 @@
         </div>
       </div>
     </section>
-
-    <!-- PROJECTS -->
-    <section class="section section--alt" id="projects">
-      <div class="container">
-        <div class="section__head reveal">
-          <p class="section__label">Engineering Portfolio</p>
-          <h2>My projects</h2>
-        </div>
-
-        <!--
-          HOW TO ADD A PROJECT
-          1. Copy everything from "START PROJECT" down to "END PROJECT" (one full project).
-          2. Paste it right after an "END PROJECT" line, inside this projects list.
-          3. Replace the words. Things to change:
-               - image file name (appears twice: src= and the small text under it)
-               - alt text, tag line, title, description
-               - the bullet points (copy or delete li lines as needed)
-               - the chips at the bottom (copy or delete span items as needed)
-          4. Put the matching photo in the images folder.
-          The photo side alternates left and right automatically.
-        -->
-        <div class="projects">
-
-          <!-- START PROJECT -->
-          <article class="project reveal">
-            <div class="project__media">
-              <div class="ph ph--wide">
-                <img src="images/airbrake-1.jpg" alt="Rocket airbrake system" onerror="this.remove()" />
-                <span>Add photo<br /><small>images/airbrake-1.jpg</small></span>
-              </div>
-            </div>
-            <div class="project__body">
-              <p class="project__tag">Personal Project &middot; Rocketry</p>
-              <h3>Independent Rocket Airbrake System</h3>
-              <p>
-                A four-panel deployable airbrake for a low-power rocket, designed in SolidWorks and built from
-                3D-printed material. A single servo drives all four panels at once, a mechanism refined through multiple
-                prototypes.
-              </p>
-              <ul class="bullets">
-                <li>Iterated a single-servo mechanism to deploy four panels simultaneously</li>
-                <li>Integrated an Arduino Nano ESP32, BEC voltage converter, and servo for deployment control</li>
-                <li>Ran ANSYS Fluent CFD to estimate drag and evaluate airbrake performance</li>
-                <li>Became a reference for Long Beach Rocketry's high-power airbrake design</li>
-              </ul>
-              <div class="chips">
-                <span>SolidWorks</span><span>ANSYS Fluent</span><span>Arduino ESP32</span><span>3D Printing</span>
-              </div>
-            </div>
-          </article>
-          <!-- END PROJECT -->
-
-          <!-- START PROJECT -->
-          <article class="project reveal">
-            <div class="project__media">
-              <div class="ph ph--wide">
-                <img src="images/edf-wing-1.jpg" alt="EDF flying wing aircraft" onerror="this.remove()" />
-                <span>Add photo<br /><small>images/edf-wing-1.jpg</small></span>
-              </div>
-            </div>
-            <div class="project__body">
-              <p class="project__tag">Personal Project &middot; RC Aircraft</p>
-              <h3>EDF-Powered Flying Wing</h3>
-              <p>
-                A Versa Wing&ndash;inspired RC aircraft modified to run on an electric ducted fan, with a custom mount and
-                full electronics integration built around airflow, structure, and balance.
-              </p>
-              <ul class="bullets">
-                <li>Designed and fabricated the EDF mount</li>
-                <li>Integrated EDF, ESC, battery, and electronics</li>
-                <li>Balanced airflow, structural support, and center of gravity</li>
-              </ul>
-              <div class="chips">
-                <span>EDF Propulsion</span><span>CAD</span><span>Fabrication</span><span>Systems Integration</span>
-              </div>
-            </div>
-          </article>
-          <!-- END PROJECT -->
-
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section__head reveal">
-          <p class="section__label">Experience</p>
-          <h2>Where I've worked and built</h2>
-        </div>
-
-        <!--
-          HOW TO ADD AN EXPERIENCE
-          1. Copy everything from "START EXPERIENCE" down to "END EXPERIENCE".
-          2. Paste it ABOVE the first "START EXPERIENCE" so the newest stays on top.
-          3. Replace the dates, title, role, and description.
-        -->
-        <div class="timeline">
-
-          <!-- START EXPERIENCE -->
-          <div class="tl reveal">
-            <div class="tl__date">Sep 2025 &ndash; Present</div>
-            <div class="tl__body">
-              <h3>Code Ninjas</h3>
-              <p class="tl__role">Coding Instructor</p>
-              <p>
-                Teach Python, JavaScript, and Scratch to students ages 5&ndash;14 through hands-on projects. I coach them through debugging and problem-solving and adjust my explanations to each student's level.
-              </p>
-            </div>
-          </div>
-          <!-- END EXPERIENCE -->
-
-          <!-- START EXPERIENCE -->
-          <div class="tl reveal">
-            <div class="tl__date">Feb 2024 &ndash; Present</div>
-            <div class="tl__body">
-              <h3>Long Beach Rocketry</h3>
-              <p class="tl__role">Mechanical Team Member &middot; formerly Structures Team</p>
-              <p>
-                Design and build structural and mechanical systems for high-power rockets. I'm currently developing a deployable airbrake for apogee control, from mechanical design and material selection to vehicle integration. Earlier, on the Structures Team, I built CAD models in SolidWorks and AutoCAD and helped manufacture molds and structural parts.
-              </p>
-            </div>
-          </div>
-          <!-- END EXPERIENCE -->
-
-          <!-- START EXPERIENCE -->
-          <div class="tl reveal">
-            <div class="tl__date">Feb 2026 &ndash; Sep 2026</div>
-            <div class="tl__body">
-              <h3>Mission Mirage Inc.</h3>
-              <p class="tl__role">Mechanical Design &amp; Airframe Engineer Intern</p>
-              <p>
-                Designed and iterated 3D CAD models of drone airframes at an early-stage UAV startup. I refined geometry and component layouts to improve packaging and weight distribution as vehicle requirements changed.
-              </p>
-            </div>
-          </div>
-          <!-- END EXPERIENCE -->
-
-          <!-- START EXPERIENCE -->
-          <div class="tl reveal">
-            <div class="tl__date">Oct 2025 &ndash; Apr 2026</div>
-            <div class="tl__body">
-              <h3>PACK Lab, CSULB</h3>
-              <p class="tl__role">Undergraduate Researcher, Robotics</p>
-              <p>
-                Researched biomimetic underwater robotics, fish-inspired propulsion, and variable-stiffness actuation. I summarized peer-reviewed studies to support early design concepts and lab discussions.
-              </p>
-            </div>
-          </div>
-          <!-- END EXPERIENCE -->
-
-          <!-- START EXPERIENCE -->
-          <div class="tl reveal">
-            <div class="tl__date">Aug 2025 &ndash; May 2026</div>
-            <div class="tl__body">
-              <h3>Beach Launch Team, CSULB</h3>
-              <p class="tl__role">Fluids Engineer</p>
-              <p>
-                Studied the team's liquid oxygen (LOX) and kerosene propulsion system through P&amp;IDs and CAD assemblies. I also documented testing procedures and failure modes to understand how the system operates and where it can fail.
-              </p>
-            </div>
-          </div>
-          <!-- END EXPERIENCE -->
-
-        </div>
-      </div>
-    </section>
-
-    <!-- BEYOND ENGINEERING -->
-    <section class="section section--alt" id="beyond">
-      <div class="container">
-        <div class="section__head reveal">
-          <p class="section__label">Beyond Engineering</p>
-          <h2>Non-nerdy stuff...</h2>
-        </div>
-
-        <!--
-          HOW TO ADD A HOBBY
-          1. Copy one full hobby box (from its opening div class="hobby reveal" to its closing div).
-          2. Paste it after the last hobby.
-          3. Change the number, the title, the sentence, and the photo file name
-             (the file name appears twice: src= and the small text under it).
-          4. Put the photo in the images folder.
-          The grid fits 3 boxes per row and wraps on its own.
-        -->
-        <div class="hobbies">
-          <div class="hobby reveal">
-            <span class="hobby__num">01</span>
-            <h3>Soccer</h3>
-            <p>15 years of competitive soccer, and a lifetime of love for the game.</p>
-            <div class="ph"><img src="images/hobby-soccer.jpg" alt="Soccer" onerror="this.remove()" /><span>Add photo<br /><small>images/hobby-soccer.jpg</small></span></div>
-          </div>
-          <div class="hobby reveal">
-            <span class="hobby__num">02</span>
-            <h3>Running</h3>
-            <p>Trying to run more often to make up for all the food I eat...</p>
-            <div class="ph"><img src="images/hobby-running.jpg" alt="Running" onerror="this.remove()" /><span>Add photo<br /><small>images/hobby-running.jpg</small></span></div>
-          </div>
-          <div class="hobby reveal">
-            <span class="hobby__num">03</span>
-            <h3>Snowboarding</h3>
-            <p>From Big Bear to Lake Tahoe, and even the slopes of Japan!</p>
-            <div class="ph"><img src="images/hobby-snowboarding.jpg" alt="Snowboarding" onerror="this.remove()" /><span>Add photo<br /><small>images/hobby-snowboarding.jpg</small></span></div>
-          </div>
-          <div class="hobby reveal">
-            <span class="hobby__num">04</span>
-            <h3>Hiking</h3>
-            <p>Always chasing scenic views :D</p>
-            <div class="ph"><img src="images/hobby-hiking.jpg" alt="Hiking" onerror="this.remove()" /><span>Add photo<br /><small>images/hobby-hiking.jpg</small></span></div>
-          </div>
-          <div class="hobby reveal">
-            <span class="hobby__num">05</span>
-            <h3>Photography</h3>
-            <p>A cute cat I stumbled upon while hiking in Japan.</p>
-            <div class="ph"><img src="images/hobby-photography.jpg" alt="Photography" onerror="this.remove()" /><span>Add photo<br /><small>images/hobby-photography.jpg</small></span></div>
-          </div>
-          <div class="hobby reveal">
-            <span class="hobby__num">06</span>
-            <h3>Fashion</h3>
-            <p>The Canadian tuxedo has never done me wrong ;) </p>
-            <div class="ph"><img src="images/hobby-fashion.jpg" alt="Fashion" onerror="this.remove()" /><span>Add photo<br /><small>images/hobby-fashion.jpg</small></span></div>
-          </div>
-          <div class="hobby reveal">
-            <span class="hobby__num">07</span>
-            <h3>Going Out</h3>
-            <p>Everything in life is a balance right :P</p>
-            <div class="ph"><img src="images/hobby-going-out.jpg" alt="Going Out" onerror="this.remove()" /><span>Add photo<br /><small>images/hobby-going-out.jpg</small></span></div>
-          </div>
-          <div class="hobby reveal">
-            <span class="hobby__num">08</span>
-            <h3>Food</h3>
-            <p>Food... need I say more?</p>
-            <div class="ph"><img src="images/hobby-food.jpg" alt="Food" onerror="this.remove()" /><span>Add photo<br /><small>images/hobby-food.jpg</small></span></div>
-          </div>
-          <div class="hobby reveal">
-            <span class="hobby__num">09</span>
-            <h3>Self Care</h3>
-            <p>A little luh calm skincare routine.</p>
-            <div class="ph"><img src="images/hobby-self-care.jpg" alt="Self Care" onerror="this.remove()" /><span>Add photo<br /><small>images/hobby-self-care.jpg</small></span></div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <div class="container contact__inner reveal">
-        <p class="section__label">Contact</p>
-        <h2>Let's build something!</h2>
-        <p class="contact__lead">
-          Open to internships, research, and project collaborations in aerospace and mechanical design.
-        </p>
-        <div class="contact__links">
-          <a href="https://github.com/Sorubii" target="_blank" rel="noopener" class="btn btn--primary">GitHub</a>
-          <a href="https://www.linkedin.com/in/nobukishiohama" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn</a>
-          <!-- Add your email below: replace you@example.com, then remove the comment markers -->
-<a href="mailto:nshio777@gmail.com" class="btn btn--ghost">Email</a>        </div>
-      </div>
-    </section>
-
   </main>
 
   <footer class="footer">
     <div class="container">
       <p>&copy; <span id="year"></span> Nobuki Shiohama</p>
-      <a href="#top">Back to top &uarr;</a>
+      <a href="./">Back to home &uarr;</a>
     </div>
   </footer>
 

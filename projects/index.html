@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Nobuki Shiohama</title>
+  <meta name="description" content="Portfolio of Nobuki Shiohama, mechanical engineering student at CSULB with a passion for aerospace." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <a href="../" class="nav__logo">NS<span>.</span></a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav__links" id="navLinks">
+      <a href="../#about">About</a>
+      <a href="../projects/">Projects</a>
+      <a href="../experience/">Experience</a>
+      <a href="../garden/">Garden</a>
+      <a href="../beyond/">Beyond Engineering</a>
+      <a href="../contact/" class="nav__cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+<!-- PROJECTS -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label">Engineering Portfolio</p>
+          <h2>My projects</h2>
+        </div>
+
+        <!--
+          HOW TO ADD A PROJECT
+          1. Copy everything from "START PROJECT" down to "END PROJECT" (one full project).
+          2. Paste it right after an "END PROJECT" line, inside this projects list.
+          3. Replace the words. Things to change:
+               - image file name (appears twice: src= and the small text under it)
+               - alt text, tag line, title, description
+               - the bullet points (copy or delete li lines as needed)
+               - the chips at the bottom (copy or delete span items as needed)
+          4. Put the matching photo in the images folder.
+          The photo side alternates left and right automatically.
+        -->
+        <div class="projects">
+
+          <!-- START PROJECT -->
+          <article class="project reveal">
+            <div class="project__media">
+              <div class="ph ph--wide">
+                <img src="../images/airbrake-1.jpg" alt="Rocket airbrake system" onerror="this.remove()" />
+                <span>Add photo<br /><small>images/airbrake-1.jpg</small></span>
+              </div>
+            </div>
+            <div class="project__body">
+              <p class="project__tag">Personal Project &middot; Rocketry</p>
+              <h3>Independent Rocket Airbrake System</h3>
+              <p>
+                A four-panel deployable airbrake for a low-power rocket, designed in SolidWorks and built from
+                3D-printed material. A single servo drives all four panels at once, a mechanism refined through multiple
+                prototypes.
+              </p>
+              <ul class="bullets">
+                <li>Iterated a single-servo mechanism to deploy four panels simultaneously</li>
+                <li>Integrated an Arduino Nano ESP32, BEC voltage converter, and servo for deployment control</li>
+                <li>Ran ANSYS Fluent CFD to estimate drag and evaluate airbrake performance</li>
+                <li>Became a reference for Long Beach Rocketry's high-power airbrake design</li>
+              </ul>
+              <div class="chips">
+                <span>SolidWorks</span><span>ANSYS Fluent</span><span>Arduino ESP32</span><span>3D Printing</span>
+              </div>
+            </div>
+          </article>
+          <!-- END PROJECT -->
+
+          <!-- START PROJECT -->
+          <article class="project reveal">
+            <div class="project__media">
+              <div class="ph ph--wide">
+                <img src="../images/edf-wing-1.jpg" alt="EDF flying wing aircraft" onerror="this.remove()" />
+                <span>Add photo<br /><small>images/edf-wing-1.jpg</small></span>
+              </div>
+            </div>
+            <div class="project__body">
+              <p class="project__tag">Personal Project &middot; RC Aircraft</p>
+              <h3>EDF-Powered Flying Wing</h3>
+              <p>
+                A Versa Wing&ndash;inspired RC aircraft modified to run on an electric ducted fan, with a custom mount and
+                full electronics integration built around airflow, structure, and balance.
+              </p>
+              <ul class="bullets">
+                <li>Designed and fabricated the EDF mount</li>
+                <li>Integrated EDF, ESC, battery, and electronics</li>
+                <li>Balanced airflow, structural support, and center of gravity</li>
+              </ul>
+              <div class="chips">
+                <span>EDF Propulsion</span><span>CAD</span><span>Fabrication</span><span>Systems Integration</span>
+              </div>
+            </div>
+          </article>
+          <!-- END PROJECT -->
+
+        </div>
+      </div>
+    </section>
+
+    
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Nobuki Shiohama</p>
+      <a href="../">Back to home &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
