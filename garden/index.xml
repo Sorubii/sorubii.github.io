@@ -6,11 +6,65 @@
       <description>Last 10 notes on Nobuki&#039;s Digital Garden</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Tag Index</title>
-    <link>https://nobukishiohama.com/garden/tags/</link>
-    <guid>https://nobukishiohama.com/garden/tags/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 10 Dec 2026 03:37:10 GMT</pubDate>
+    <title>6.2 Rigid Body Equations of Motion</title>
+    <link>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-6-%E2%80%93-rigid-body-kinetics/6.2-rigid-body-equations-of-motion</link>
+    <guid>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-6-%E2%80%93-rigid-body-kinetics/6.2-rigid-body-equations-of-motion</guid>
+    <description><![CDATA[ Rigid Body Equations of Motion Rigid body kinetics relates external forces and moments to translational and rotational acceleration. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 04:06:12 GMT</pubDate>
+  </item><item>
+    <title>6.3 Rigid Body Work and Energy</title>
+    <link>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-6-%E2%80%93-rigid-body-kinetics/6.3-rigid-body-work-and-energy</link>
+    <guid>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-6-%E2%80%93-rigid-body-kinetics/6.3-rigid-body-work-and-energy</guid>
+    <description><![CDATA[ Rigid Body Work and Energy Rigid body kinetic energy includes both translation and rotation. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 04:06:12 GMT</pubDate>
+  </item><item>
+    <title>6.4 Rigid Body Impulse and Momentum</title>
+    <link>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-6-%E2%80%93-rigid-body-kinetics/6.4-rigid-body-impulse-and-momentum</link>
+    <guid>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-6-%E2%80%93-rigid-body-kinetics/6.4-rigid-body-impulse-and-momentum</guid>
+    <description><![CDATA[ Rigid Body Impulse and Momentum Rigid body momentum analysis includes both translational and rotational motion. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 04:06:12 GMT</pubDate>
+  </item><item>
+    <title>7.1 Undamped Free Vibrations</title>
+    <link>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-7-%E2%80%93-mechanical-vibrations/7.1-undamped-free-vibrations</link>
+    <guid>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-7-%E2%80%93-mechanical-vibrations/7.1-undamped-free-vibrations</guid>
+    <description><![CDATA[ Undamped Free Vibrations Free vibration occurs when a system oscillates after an initial disturbance without continuous external excitation. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 04:06:12 GMT</pubDate>
+  </item><item>
+    <title>7.2 Damped Free Vibrations</title>
+    <link>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-7-%E2%80%93-mechanical-vibrations/7.2-damped-free-vibrations</link>
+    <guid>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-7-%E2%80%93-mechanical-vibrations/7.2-damped-free-vibrations</guid>
+    <description><![CDATA[ Damped Free Vibrations Damping dissipates mechanical energy and modifies oscillatory motion. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 04:06:12 GMT</pubDate>
+  </item><item>
+    <title>8.1 Forced Vibrations and Resonance</title>
+    <link>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-8-%E2%80%93-forced-vibrations/8.1-forced-vibrations-and-resonance</link>
+    <guid>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/chapter-8-%E2%80%93-forced-vibrations/8.1-forced-vibrations-and-resonance</guid>
+    <description><![CDATA[ Forced Vibrations and Resonance Forced vibration occurs when an external time-dependent force acts on a mechanical system. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 04:06:12 GMT</pubDate>
+  </item><item>
+    <title>Dynamics Formula Sheet</title>
+    <link>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/dynamics-formula-sheet</link>
+    <guid>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/dynamics-formula-sheet</guid>
+    <description><![CDATA[ Dynamics Formula Sheet Course: MAE 373 1. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 04:06:12 GMT</pubDate>
+  </item><item>
+    <title>Dynamics Problem Solving</title>
+    <link>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/dynamics-problem-solving</link>
+    <guid>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/dynamics-problem-solving</guid>
+    <description><![CDATA[ Dynamics Problem Solving General Procedure Identify whether the system is a particle or rigid body. Draw the physical system. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 04:06:12 GMT</pubDate>
+  </item><item>
+    <title>MAE 373 – Central hub</title>
+    <link>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/mae-373-%E2%80%93-central-hub</link>
+    <guid>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/mae-371-%E2%80%93-dynamics/notes/mae-373-%E2%80%93-central-hub</guid>
+    <description><![CDATA[ Dynamics Course: MAE 373 Study of the motion of particles and rigid bodies and the forces, moments, energy, and momentum associated with their motion. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 04:06:12 GMT</pubDate>
+  </item><item>
+    <title>1. Foundations of Government</title>
+    <link>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/posc-100-%E2%80%93-introduction-to-american-government/notes/1.-foundations-of-government</link>
+    <guid>https://nobukishiohama.com/garden/school/year-3---junior/fall-2026/posc-100-%E2%80%93-introduction-to-american-government/notes/1.-foundations-of-government</guid>
+    <description><![CDATA[ Foundations of Government Government is the system through which a society establishes laws, maintains order, and makes collective decisions. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 04:06:12 GMT</pubDate>
   </item>
     </channel>
   </rss>
